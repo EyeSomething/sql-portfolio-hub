@@ -10,10 +10,10 @@ Every project is **100% reproducible** with a ready-to-query SQLite database, ra
 
 | # | Project | Level | Key Business Questions | Core SQL Skills |
 |---|---|---|---|---|
-| 1 | **`coffee-shop-sales-sql`** | Beginner | Store profitability after rent, peak staffing hours, product margins, loyalty AOV lift | `JOIN`, `GROUP BY`, `HAVING`, `CASE WHEN`, `STRFTIME`, subqueries |
-| 2 | **`music-streaming-engagement-sql`** | Beginner–Intermediate | Free-to-paid conversion by channel, dormant signups, MAU, churned vs. active listening | CTEs (`WITH`), `LEFT JOIN` anti-joins, correlated subqueries, `JULIANDAY` |
-| 3 | **`ecommerce-rfm-retention-sql`** | Intermediate | Monthly net revenue & MoM growth, return rate diagnostics, repeat purchase timing, RFM segments | `LAG()`, `RANK()`, `ROW_NUMBER()`, `NTILE(4)`, running totals `SUM() OVER` |
-| 4 | **`saas-mrr-cohorts-sql`** | Intermediate | MRR movement waterfall (New/Expansion/Churn), Month 0–6 cohort retention, support ticket churn impact | `LAG()`/`LEAD()` waterfall, cohort pivots, `DENSE_RANK()`, multi-CTE pipelines |
+| 1 | **[coffee-shop-sales-sql](https://github.com/EyeSomething/coffee-shop-sales-sql)** | Beginner | Store profitability after rent, peak staffing hours, product margins, loyalty AOV lift | `JOIN`, `GROUP BY`, `HAVING`, `CASE WHEN`, `STRFTIME`, subqueries |
+| 2 | **[music-streaming-engagement-sql](https://github.com/EyeSomething/music-streaming-engagement-sql)** | Beginner–Intermediate | Free-to-paid conversion by channel, dormant signups, MAU, churned vs. active listening | CTEs (`WITH`), `LEFT JOIN` anti-joins, correlated subqueries, `JULIANDAY` |
+| 3 | **[ecommerce-rfm-retention-sql](https://github.com/EyeSomething/ecommerce-rfm-retention-sql)** | Intermediate | Monthly net revenue & MoM growth, return rate diagnostics, repeat purchase timing, RFM segments | `LAG()`, `RANK()`, `ROW_NUMBER()`, `NTILE(4)`, running totals `SUM() OVER` |
+| 4 | **[saas-mrr-cohorts-sql](https://github.com/EyeSomething/saas-mrr-cohorts-sql)** | Intermediate | MRR movement waterfall (New/Expansion/Churn), Month 0–6 cohort retention, support ticket churn impact | `LAG()`/`LEAD()` waterfall, cohort pivots, `DENSE_RANK()`, multi-CTE pipelines |
 
 ---
 
