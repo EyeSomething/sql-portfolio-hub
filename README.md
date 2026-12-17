@@ -1,6 +1,6 @@
 # SQL Data Analysis Portfolio
 
-A curated portfolio of **9 beginner-to-intermediate SQL case studies** demonstrating relational schema design, data quality checks, aggregations, `JOIN`s, `CASE WHEN`, CTEs, window functions, RFM segmentation, MRR waterfalls, and cohort retention analysis.
+A curated portfolio of **10 beginner-to-intermediate SQL case studies** demonstrating relational schema design, data quality checks, aggregations, `JOIN`s, `CASE WHEN`, CTEs, window functions, RFM segmentation, MRR waterfalls, and cohort retention analysis.
 
 Every project is **100% reproducible** with a ready-to-query SQLite database, raw CSVs, commented `.sql` files, exported query outputs, and SVG visuals.
 
@@ -26,6 +26,7 @@ Every project is **100% reproducible** with a ready-to-query SQLite database, ra
 | 7 | **[music-streaming-engagement-sql](https://github.com/EyeSomething/music-streaming-engagement-sql)** | Beginner–Intermediate | Free-to-paid conversion by channel, dormant signups, MAU, churned vs. active listening | CTEs (`WITH`), `LEFT JOIN` anti-joins, correlated subqueries, `JULIANDAY` |
 | 8 | **[ecommerce-rfm-retention-sql](https://github.com/EyeSomething/ecommerce-rfm-retention-sql)** | Intermediate | Monthly net revenue & MoM growth, return rate diagnostics, repeat purchase timing, RFM segments | `LAG()`, `RANK()`, `ROW_NUMBER()`, `NTILE(4)`, running totals `SUM() OVER` |
 | 9 | **[saas-mrr-cohorts-sql](https://github.com/EyeSomething/saas-mrr-cohorts-sql)** | Intermediate | MRR movement waterfall (New/Expansion/Churn), Month 0–6 cohort retention, support ticket churn impact | `LAG()`/`LEAD()` waterfall, cohort pivots, `DENSE_RANK()`, multi-CTE pipelines |
+| 10 | **[hotel-bookings-revenue-sql](https://github.com/EyeSomething/hotel-bookings-revenue-sql)** | Intermediate | Hotel ADR & RevPAR, OTA commission impact, booking lead-time cancellations, top room types | `LAG()`, `DENSE_RANK()`, `SUM() OVER`, `JULIANDAY()`, net revenue modeling |
 
 ---
 
